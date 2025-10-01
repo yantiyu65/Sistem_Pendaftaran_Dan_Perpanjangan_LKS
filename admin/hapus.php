@@ -1,0 +1,22 @@
+<?php 
+    include_once '../koneksi.php';
+
+    $id = $_GET["id"];
+
+    if ( hapusP($id) > 0) {
+        echo "
+        <script>
+        alert('data berhasil dihapus');
+        document.location.href = 'pendaftaran.php'
+        </script>
+        ";
+        
+    }else{
+        echo "
+            <script>
+            alert('data gagal dihapus');
+            document.location.href = 'pendaftaran.php'
+            </script>
+            ";
+    }
+?>
